@@ -1,18 +1,19 @@
 ## Retail Transaction Data Cleaning
 
-### Problems
-Raw Retail Tranasction data from Business System had missing values,duplicate records and inconsistent formatting
+### Overview
+This project cleans raw retail transaction data exported from a business system to make it suitable for analysis and reporting.
 
-### cleaning decision taken
-- Standardize column names
-- Removed returned or cancelled records(negative quantities)
+### Work Performed
+- Standardized column names for consistency
+- Removed cancelled or returned transactions (negative quantities)
+- Handled missing customer identifiers by removing unusable records
 - Removed duplicate rows
-- Removed missing column of CustomerId(because its not useable for analysis)
-- Converted invoice date time to proper format
+- Converted invoice dates to a proper datetime format
 
-### tools used
+### Deliverables
+- Cleaned transaction dataset ready for analysis
+- Reproducible Python script used for the cleaning process
+
+### Tools
 - Python
 - Pandas
-
-### Result
-- Clean and analysis ready dataset.
